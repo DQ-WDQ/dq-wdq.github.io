@@ -1,0 +1,425 @@
+:root {
+  --bg: #ffffff;
+  --text: #050505;
+  --muted: #666666;
+  --link: #2f8dde;
+  --line: #dddddd;
+  --footer: #1c1c1c;
+  --footer-text: #ffffff;
+  --shadow: 0 7px 18px rgba(0, 0, 0, 0.18);
+  --shell: min(100%, 1030px);
+}
+
+html[data-theme="dark"] {
+  --bg: #101010;
+  --text: #f1f1f1;
+  --muted: #bcbcbc;
+  --link: #68aef0;
+  --line: #303030;
+  --footer: #050505;
+  --footer-text: #f4f4f4;
+  --shadow: 0 7px 20px rgba(0, 0, 0, 0.45);
+}
+
+html[data-lang="en"] [data-i18n="zh"],
+html[data-lang="zh"] [data-i18n="en"] {
+  display: none !important;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.site-topbar {
+  height: 57px;
+  border-bottom: 1px solid var(--line);
+}
+
+.topbar-inner {
+  width: var(--shell);
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+  padding: 0 15px;
+}
+
+.brand {
+  font-size: 16px;
+}
+
+.lang-toggle,
+.theme-toggle {
+  width: 28px;
+  height: 28px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.lang-toggle {
+  color: var(--link);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.theme-toggle span {
+  display: block;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.page-shell {
+  width: var(--shell);
+  margin: 0 auto;
+  padding: 48px 15px 88px;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 60px;
+  align-items: start;
+}
+
+.intro-copy h1,
+.news-section h2,
+.publication-section h2 {
+  margin: 0;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.intro-copy h1 {
+  font-size: 40px;
+}
+
+.news-section h2,
+.publication-section h2 {
+  font-size: 32px;
+}
+
+.intro-copy h1 span {
+  margin-left: 0.08em;
+}
+
+.affiliation {
+  margin: 0 0 18px;
+}
+
+.intro-copy h2 {
+  margin: 0 0 6px;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.intro-copy p {
+  margin: 0 0 16px;
+}
+
+.profile-card {
+  margin-top: 96px;
+}
+
+.profile-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.48;
+  border-radius: 4px;
+  box-shadow: var(--shadow);
+}
+
+.profile-card img {
+  object-fit: cover;
+}
+
+.address {
+  margin-top: 14px;
+}
+
+.address p {
+  margin: 0;
+}
+
+.news-section,
+.publication-section {
+  margin-top: 28px;
+}
+
+.selected-heading {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.selected-heading:hover {
+  color: var(--link);
+}
+
+.news-list {
+  margin-top: 8px;
+  display: grid;
+  gap: 0;
+}
+
+.news-item {
+  display: grid;
+  grid-template-columns: 20% minmax(0, 1fr);
+  gap: 0;
+  align-items: baseline;
+}
+
+.news-item time {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.news-item p {
+  margin: 0;
+}
+
+.highlight-blue {
+  color: var(--link);
+  font-weight: 700;
+}
+
+.publication-list {
+  margin-top: 26px;
+  display: grid;
+  gap: 28px;
+}
+
+.publication {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+
+.pub-media {
+  width: 140px;
+}
+
+.venue {
+  min-height: 23px;
+  padding: 2px 10px;
+  border-radius: 5px;
+  background: var(--link);
+  color: #ffffff;
+  box-shadow: var(--shadow);
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.pub-media img {
+  display: block;
+  width: 100%;
+  height: 64px;
+  margin-top: 8px;
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: var(--shadow);
+  background: #ffffff;
+}
+
+.pub-body h3 {
+  margin: 0 0 2px;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.authors,
+.venue-line {
+  margin: 0;
+}
+
+.authors {
+  color: var(--text);
+}
+
+.authors strong {
+  color: var(--link);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.venue-line {
+  font-style: italic;
+}
+
+.pub-links {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pub-links a {
+  min-width: 52px;
+  padding: 3px 12px;
+  border: 1px solid var(--text);
+  border-radius: 3px;
+  color: var(--text);
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.pub-links a:hover {
+  color: var(--bg);
+  background: var(--text);
+  text-decoration: none;
+}
+
+.contact-section {
+  margin-top: 72px;
+  text-align: center;
+}
+
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+}
+
+.contact-icons a {
+  color: var(--text);
+  font-size: 58px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.email {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--text);
+  font-size: 12px;
+}
+
+.site-footer {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 20;
+  min-height: 35px;
+  padding: 8px 24px;
+  background: var(--footer);
+  color: var(--footer-text);
+  text-align: center;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.site-footer span + span {
+  margin-left: 6px;
+}
+
+@media (max-width: 1000px) {
+  body {
+    font-size: 16px;
+  }
+
+  .site-topbar {
+    height: 57px;
+  }
+
+  .page-shell {
+    width: 100%;
+    padding: 40px 16px 72px;
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .profile-card {
+    max-width: 300px;
+    margin-top: 12px;
+  }
+
+  .news-item {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .publication {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .pub-media {
+    width: min(260px, 100%);
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    font-size: 16px;
+  }
+
+  .brand {
+    font-size: 16px;
+  }
+
+  .intro-copy h1,
+  .news-section h2,
+  .publication-section h2 {
+    font-size: 36px;
+  }
+
+  .intro-copy h1 span {
+    display: block;
+    margin-left: 0;
+  }
+
+  .intro-copy h2 {
+    font-size: 24px;
+  }
+
+  .pub-body h3 {
+    font-size: 16px;
+  }
+
+  .contact-icons a {
+    font-size: 54px;
+  }
+
+  .site-footer {
+    position: static;
+    font-size: 15px;
+  }
+
+  .page-shell {
+    padding-bottom: 48px;
+  }
+}
