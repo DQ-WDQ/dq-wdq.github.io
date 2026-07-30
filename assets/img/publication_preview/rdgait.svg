@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="520" viewBox="0 0 1900 520">
+  <defs>
+    <style>
+      .title {
+        font: 700 34px Georgia, "Times New Roman", serif;
+        fill: #111;
+      }
+      .label {
+        font: 700 22px Georgia, "Times New Roman", serif;
+        fill: #111;
+      }
+      .small {
+        font: 700 16px Georgia, "Times New Roman", serif;
+        fill: #222;
+      }
+      .tiny {
+        font: 14px Georgia, "Times New Roman", serif;
+        fill: #333;
+      }
+      .dash-green {
+        fill: none;
+        stroke: #9bd788;
+        stroke-width: 3;
+        stroke-dasharray: 10 10;
+      }
+      .dash-purple {
+        fill: none;
+        stroke: #9992d6;
+        stroke-width: 3;
+        stroke-dasharray: 10 10;
+      }
+      .dash-blue {
+        fill: none;
+        stroke: #6eb6df;
+        stroke-width: 3;
+        stroke-dasharray: 10 10;
+      }
+      .arrow {
+        stroke: #8bb9c2;
+        stroke-width: 5;
+        marker-end: url(#arrow);
+      }
+      .thin-arrow {
+        stroke: #111;
+        stroke-width: 2.5;
+        marker-end: url(#black-arrow);
+      }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 Z" fill="#8bb9c2" />
+    </marker>
+    <marker id="black-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 Z" fill="#111" />
+    </marker>
+    <linearGradient id="floor" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f5f5f5" />
+      <stop offset="1" stop-color="#d8d8d8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1900" height="520" fill="#fff" />
+
+  <g transform="translate(16 48)">
+    <polygon points="110,28 420,172 240,372 0,230" fill="url(#floor)" />
+    <polyline points="110,28 110,0 195,45 195,76" fill="none" stroke="#222" stroke-width="4" />
+    <rect x="56" y="178" width="88" height="28" rx="2" fill="#f04a3a" />
+    <rect x="60" y="154" width="30" height="18" fill="#b6d1e8" />
+    <path d="M155 155 q28 28 0 56 M172 137 q46 46 0 92 M188 120 q66 66 0 126" fill="none" stroke="#111" stroke-width="4" />
+    <text x="30" y="126" class="label">Single-chip</text>
+    <text x="34" y="154" class="label">mmWave Radar</text>
+    <g transform="translate(150 230)">
+      <circle cx="0" cy="0" r="17" fill="#f2b35f" />
+      <rect x="-10" y="18" width="20" height="64" rx="8" fill="#c85c3f" />
+      <line x1="-8" y1="80" x2="-32" y2="124" stroke="#83442f" stroke-width="9" />
+      <line x1="8" y1="80" x2="30" y2="124" stroke="#83442f" stroke-width="9" />
+    </g>
+    <g transform="translate(330 188)">
+      <circle cx="0" cy="0" r="14" fill="#f7c483" />
+      <rect x="-8" y="16" width="16" height="68" rx="8" fill="#f5b642" />
+      <line x1="-5" y1="82" x2="-28" y2="128" stroke="#555" stroke-width="8" />
+      <line x1="6" y1="82" x2="32" y2="128" stroke="#555" stroke-width="8" />
+    </g>
+  </g>
+
+  <path d="M470 250 H505" class="arrow" />
+  <text x="452" y="232" class="small">IF</text>
+  <text x="436" y="252" class="small">signal</text>
+
+  <g transform="translate(505 28)">
+    <rect x="0" y="0" width="420" height="464" rx="28" fill="#f3faef" stroke="#ddebd6" />
+    <text x="90" y="43" class="title">Target Extraction</text>
+    <rect x="18" y="72" width="384" height="40" rx="8" class="dash-green" />
+    <text x="110" y="99" class="label">RD heatmap generation</text>
+    <line x1="210" y1="112" x2="210" y2="136" class="thin-arrow" />
+    <rect x="18" y="138" width="384" height="40" rx="8" class="dash-green" />
+    <text x="130" y="165" class="label">Background filtering</text>
+    <line x1="210" y1="178" x2="210" y2="202" class="thin-arrow" />
+    <rect x="18" y="204" width="384" height="92" rx="12" class="dash-green" />
+    <text x="48" y="232" class="label">Target clustering and partitioning</text>
+    <g transform="translate(54 246)">
+      <rect width="58" height="46" fill="#3f005d" />
+      <circle cx="14" cy="13" r="3" fill="#13cdd6" />
+      <circle cx="26" cy="22" r="3" fill="#2ee88a" />
+      <circle cx="42" cy="30" r="3" fill="#f5e642" />
+      <path d="M64 22 H108" class="thin-arrow" />
+      <rect x="116" y="9" width="54" height="28" fill="none" stroke="#f15a24" stroke-width="3" stroke-dasharray="8 5" />
+      <path d="M177 22 H224" class="thin-arrow" />
+      <rect x="234" y="9" width="54" height="28" fill="none" stroke="#f15a24" stroke-width="3" stroke-dasharray="8 5" />
+    </g>
+    <line x1="210" y1="296" x2="210" y2="320" class="thin-arrow" />
+    <rect x="18" y="322" width="384" height="74" rx="10" class="dash-green" />
+    <text x="86" y="350" class="label">Target tracking (AB3DMOT)</text>
+    <path d="M92 372 c18 -28 52 -28 70 0" fill="none" stroke="#4483d8" stroke-width="3" />
+    <path d="M183 372 c18 -28 52 -28 70 0" fill="none" stroke="#ff9f1c" stroke-width="3" />
+    <path d="M274 372 c18 -28 52 -28 70 0" fill="none" stroke="#37b24d" stroke-width="3" />
+    <line x1="210" y1="396" x2="210" y2="418" class="thin-arrow" />
+    <rect x="18" y="418" width="384" height="34" rx="6" fill="none" stroke="#ff7f0e" stroke-width="4" stroke-dasharray="14 10" />
+    <text x="34" y="443" class="label" fill="#d46c16">RDStack generation</text>
+    <g transform="translate(222 421)">
+      <rect width="16" height="28" fill="#3f005d" />
+      <rect x="22" width="16" height="28" fill="#57147b" />
+      <rect x="44" width="16" height="28" fill="#3f005d" />
+      <rect x="66" width="16" height="28" fill="#57147b" />
+      <rect x="88" width="16" height="28" fill="#3f005d" />
+      <rect x="110" width="16" height="28" fill="#57147b" />
+    </g>
+  </g>
+
+  <path d="M925 470 H982" class="arrow" />
+  <text x="930" y="454" class="small">RDStack</text>
+
+  <g transform="translate(980 28)">
+    <rect x="0" y="0" width="468" height="464" rx="28" fill="#f1f1fb" stroke="#e2e1f2" />
+    <text x="122" y="43" class="title">Ghost Detection</text>
+    <rect x="18" y="70" width="432" height="92" rx="10" class="dash-purple" />
+    <text x="118" y="100" class="label">Torso velocity estimation</text>
+    <rect x="52" y="112" width="180" height="48" fill="#47126b" />
+    <rect x="284" y="112" width="150" height="48" fill="#47126b" />
+    <path d="M58 144 C90 104 116 154 146 122 S198 150 228 118" fill="none" stroke="#1ab7bd" stroke-width="4" />
+    <path d="M292 144 C326 104 356 154 388 122 S420 150 432 118" fill="none" stroke="#1ab7bd" stroke-width="4" />
+    <line x1="234" y1="164" x2="234" y2="190" class="thin-arrow" />
+    <rect x="18" y="194" width="432" height="132" rx="12" class="dash-purple" />
+    <text x="54" y="222" class="label">Velocity change pattern correlation</text>
+    <g transform="translate(52 236)">
+      <line x1="0" y1="60" x2="148" y2="60" stroke="#111" stroke-width="2" />
+      <line x1="0" y1="60" x2="0" y2="5" stroke="#111" stroke-width="2" />
+      <path d="M4 37 C24 20 44 52 64 34 S106 20 146 38" fill="none" stroke="#ff4d4f" stroke-width="3" />
+      <rect x="14" y="22" width="28" height="38" fill="none" stroke="#5599ff" stroke-width="3" />
+      <text x="26" y="10" class="tiny" fill="#8a6de9">Sliding windows</text>
+    </g>
+    <g transform="translate(252 236)">
+      <line x1="0" y1="60" x2="148" y2="60" stroke="#111" stroke-width="2" />
+      <line x1="0" y1="60" x2="0" y2="5" stroke="#111" stroke-width="2" />
+      <path d="M4 37 C24 20 44 52 64 34 S106 20 146 38" fill="none" stroke="#32cba3" stroke-width="3" />
+      <rect x="14" y="22" width="28" height="38" fill="none" stroke="#5599ff" stroke-width="3" />
+      <text x="26" y="10" class="tiny" fill="#8a6de9">Sliding windows</text>
+    </g>
+    <rect x="30" y="336" width="128" height="94" rx="12" fill="#f7f7ff" stroke="#d0ccf0" stroke-dasharray="8 6" />
+    <circle cx="58" cy="365" r="13" fill="#0b4f6c" />
+    <circle cx="100" cy="365" r="13" fill="#0b4f6c" />
+    <circle cx="58" cy="407" r="13" fill="#f6a46a" />
+    <circle cx="100" cy="407" r="13" fill="#0b4f6c" />
+    <text x="42" y="448" class="tiny">Correlation</text>
+    <text x="32" y="466" class="tiny">coefficient matrix</text>
+    <rect x="198" y="334" width="236" height="118" rx="12" fill="#fff8f2" stroke="#ff7f0e" stroke-width="4" stroke-dasharray="14 10" />
+    <text x="266" y="365" class="label" fill="#f58220">Ghost/subject detection</text>
+    <text x="228" y="402" class="small" fill="#d62728">Subject</text>
+    <path d="M310 397 C340 376 370 416 410 395" fill="none" stroke="#ff4d4f" stroke-width="3" />
+    <text x="230" y="438" class="small" fill="#2ab7ca">Ghost</text>
+    <path d="M310 433 C340 412 370 452 410 431" fill="none" stroke="#22c7a9" stroke-width="3" />
+  </g>
+
+  <path d="M1448 296 H1494" class="arrow" />
+  <text x="1454" y="278" class="small">v</text>
+  <text x="1469" y="286" class="tiny">series</text>
+  <path d="M1390 470 H1494" class="arrow" />
+  <text x="1340" y="452" class="small">Ghost list</text>
+  <text x="1312" y="474" class="small">RDStack w/o ghosts</text>
+
+  <g transform="translate(1490 28)">
+    <rect x="0" y="0" width="390" height="464" rx="28" fill="#fbfbef" stroke="#ecebd2" />
+    <text x="72" y="43" class="title">Gait Recognition</text>
+    <rect x="30" y="72" width="160" height="230" rx="12" class="dash-blue" />
+    <text x="75" y="104" class="label">Gait</text>
+    <text x="50" y="132" class="label">segmentation</text>
+    <rect x="78" y="154" width="82" height="116" fill="#53127d" />
+    <path d="M90 228 C106 165 126 164 150 226" fill="none" stroke="#f24040" stroke-width="5" />
+    <line x1="112" y1="154" x2="112" y2="270" stroke="#e33" stroke-width="3" stroke-dasharray="9 6" />
+    <line x1="142" y1="154" x2="142" y2="270" stroke="#e33" stroke-width="3" stroke-dasharray="9 6" />
+    <text x="94" y="208" class="tiny" fill="#fff">Torso</text>
+    <text x="88" y="228" class="tiny" fill="#fff">velocity peak</text>
+    <g transform="translate(32 314)">
+      <rect width="16" height="52" fill="#3f005d" />
+      <rect x="26" width="16" height="52" fill="#57147b" />
+      <rect x="52" width="16" height="52" fill="#3f005d" />
+      <text x="90" y="36" class="label">...</text>
+      <rect x="152" width="16" height="52" fill="#57147b" />
+      <rect x="178" width="16" height="52" fill="#3f005d" />
+    </g>
+    <path d="M205 210 H230" class="thin-arrow" />
+    <rect x="236" y="72" width="130" height="230" rx="12" class="dash-blue" />
+    <text x="270" y="104" class="label">Attention</text>
+    <text x="250" y="132" class="label">based</text>
+    <text x="260" y="160" class="label">network</text>
+    <g transform="translate(272 188)">
+      <line x1="28" y1="0" x2="28" y2="145" stroke="#111" stroke-width="2" />
+      <rect x="0" y="34" width="90" height="16" rx="4" fill="#bfe5c4" stroke="#111" />
+      <rect x="0" y="66" width="90" height="16" rx="4" fill="#f5bfd5" stroke="#111" />
+      <rect x="0" y="98" width="90" height="16" rx="4" fill="#f8efb8" stroke="#111" />
+      <rect x="0" y="130" width="90" height="16" rx="4" fill="#c6b5e6" stroke="#111" />
+      <path d="M45 50 V66 M45 82 V98 M45 114 V130" class="thin-arrow" />
+    </g>
+    <rect x="28" y="360" width="154" height="82" rx="9" fill="#fffdf6" stroke="#bcd8ee" stroke-dasharray="8 6" />
+    <text x="50" y="386" class="label">Rapid deployment</text>
+    <text x="44" y="420" class="tiny">Radar Placement</text>
+    <text x="44" y="444" class="tiny">User Registration</text>
+    <rect x="200" y="370" width="94" height="64" rx="8" fill="#f3dfef" />
+    <text x="212" y="406" class="small" fill="#c56ae0">Pretrain</text>
+    <text x="306" y="406" class="small">VS</text>
+    <rect x="328" y="360" width="48" height="80" fill="none" stroke="#ff7f0e" stroke-width="4" stroke-dasharray="14 10" />
+    <text x="330" y="350" class="small" fill="#f58220">User Id</text>
+    <rect x="336" y="374" width="16" height="48" fill="#111" />
+    <rect x="356" y="374" width="16" height="48" fill="#111" />
+  </g>
+</svg>

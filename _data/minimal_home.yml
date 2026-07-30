@@ -1,0 +1,158 @@
+name: Dequan Wang
+name_cn: 王德全
+initials: DW
+affiliation_label: University of Science and Technology of China (USTC)
+affiliation_label_zh: 中国科学技术大学
+affiliation_url: "https://www.ustc.edu.cn/"
+homepage_title: "Welcome to Dequan's Homepage!"
+homepage_title_zh: "欢迎来到德全的个人主页！"
+bio:
+  - "I am a final-year Ph.D. candidate at the University of Science and Technology of China (USTC), supervised by Professor Yanyong Zhang, and expect to graduate in March 2027. I received my Bachelor’s degree in Computer Science and Technology from USTC in 2021."
+  - "My research interests lie in multimodal intelligent sensing, including mmWave sensing, event-based vision, SLAM, gait recognition, UAV tracking, and speech enhancement. I have experience with diverse sensing modalities such as mmWave radar, cameras, LiDAR, event cameras, IMU, MoCap, and audio. I enjoy discovering insights from real-world sensing problems and developing innovative, practical systems to address them."
+bio_zh:
+  - "我是中国科学技术大学博士研究生，导师为张燕咏教授，预计于 2027 年 3 月毕业。此前，我于 2021 年在中国科学技术大学获得计算机科学与技术学士学位。"
+  - "我的研究兴趣是多模态智能感知，包括毫米波感知、事件视觉、SLAM、步态识别、无人机跟踪和语音增强。我熟悉毫米波雷达、相机、LiDAR、事件相机、IMU、MoCap 和音频等多种传感模态，并致力于从真实世界感知问题中发现规律，构建创新且实用的系统。"
+profile_image: profile-dequan.jpg
+address:
+  - "Xinzhi Building B803"
+  - "No.100 Fuxing Road, Hefei, Anhui"
+address_zh:
+  - "信智楼 B803"
+  - "安徽省合肥市复兴路 100 号"
+news:
+  - date: "Jun 22, 2026"
+    date_zh: "2026年6月22日"
+    text: 'Our paper <span class="highlight-blue">Needle in a Haystack</span> appeared in MobiSys 2026.'
+    text_zh: '我们的论文 <span class="highlight-blue">Needle in a Haystack</span> 发表于 MobiSys 2026。'
+  - date: "May 04, 2026"
+    date_zh: "2026年5月4日"
+    text: 'Our paper <span class="highlight-blue">mmOVD+</span> was accepted by IEEE Transactions on Mobile Computing.'
+    text_zh: '我们的论文 <span class="highlight-blue">mmOVD+</span> 被 IEEE Transactions on Mobile Computing 录用。'
+  - date: "Apr 13, 2026"
+    date_zh: "2026年4月13日"
+    text: 'Our paper <span class="highlight-blue">FeelWave</span> appeared in CHI 2026.'
+    text_zh: '我们的论文 <span class="highlight-blue">FeelWave</span> 发表于 CHI 2026。'
+  - date: "Apr 13, 2026"
+    date_zh: "2026年4月13日"
+    text: 'Our paper <span class="highlight-blue">FlowGait</span> appeared in CHI 2026.'
+    text_zh: '我们的论文 <span class="highlight-blue">FlowGait</span> 发表于 CHI 2026。'
+  - date: "Dec 02, 2025"
+    date_zh: "2025年12月2日"
+    text: 'Our paper <span class="highlight-blue">mmMUSE</span> appeared in IMWUT 2025.'
+    text_zh: '我们的论文 <span class="highlight-blue">mmMUSE</span> 发表于 IMWUT 2025。'
+  - date: "Nov 03, 2025"
+    date_zh: "2025年11月3日"
+    text: 'Our paper <span class="highlight-blue">Ghost Points Matter</span> appeared in MobiCom 2025.'
+    text_zh: '我们的论文 <span class="highlight-blue">Ghost Points Matter</span> 发表于 MobiCom 2025。'
+  - date: "Sep 03, 2025"
+    date_zh: "2025年9月3日"
+    text: 'Our paper <span class="highlight-blue">GR-Fall</span> appeared in IMWUT 2025.'
+    text_zh: '我们的论文 <span class="highlight-blue">GR-Fall</span> 发表于 IMWUT 2025。'
+  - date: "Sep 09, 2024"
+    date_zh: "2024年9月9日"
+    text: 'Our paper <span class="highlight-blue">RDGait</span> appeared in IMWUT 2024.'
+    text_zh: '我们的论文 <span class="highlight-blue">RDGait</span> 发表于 IMWUT 2024。'
+publications:
+  - venue: "MobiSys 2026"
+    image: publication_preview/bsense.png
+    title: "Needle in a Haystack: Tracking UAVs from Massive Noise in Real-World 5G-A Base Station Data"
+    title_zh: "大海捞针：从真实 5G-A 基站海量噪声数据中跟踪无人机"
+    authors: "C Meng, C He, Y Jiang, X Fan, <strong>D Wang</strong>, L Wang, J Ji, Y Zhang"
+    publication: "Proceedings of the 24th Annual International Conference on Mobile Systems, Applications, and Services, 2026"
+    publication_zh: "第 24 届 ACM 移动系统、应用与服务国际会议论文集，2026"
+    links:
+      - label: Scholar
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cjSBDlAAAAAJ&sortby=pubdate&citation_for_view=cjSBDlAAAAAJ:zYLM7Y9cAGgC"
+  - venue: "TMC 2026"
+    image: publication_preview/mmovd.png
+    title: "mmOVD+: Detecting Fully Occluded Vehicles With Millimeter-Wave Signals"
+    title_zh: "mmOVD+：利用毫米波信号检测完全遮挡车辆"
+    authors: "C He, C Meng, X Fan, <strong>D Wang</strong>, L Zhang, Y Yan, Y Zhang"
+    publication: "IEEE Transactions on Mobile Computing, 2026"
+    publication_zh: "IEEE Transactions on Mobile Computing，2026"
+    links:
+      - label: Scholar
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cjSBDlAAAAAJ&sortby=pubdate&citation_for_view=cjSBDlAAAAAJ:W7OEmFMy1HYC"
+  - venue: "CHI 2026"
+    image: publication_preview/feelwave.png
+    title: "FeelWave: Enabling Emotion-Aware Voice Interaction through Noise-Robust mmWave Emotion Sensing"
+    title_zh: "FeelWave：通过抗噪毫米波情绪感知实现情绪感知语音交互"
+    authors: "L Wang, Y Zuo, <strong>D Wang</strong>, C He, C Meng, X Zhang, X Fan, Y Zhang"
+    publication: "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems, 2026"
+    publication_zh: "2026 年 CHI 人机交互会议论文集，2026"
+    links:
+      - label: Scholar
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cjSBDlAAAAAJ&sortby=pubdate&citation_for_view=cjSBDlAAAAAJ:Y0pCki6q_DkC"
+  - venue: "CHI 2026"
+    image: publication_preview/flowgait.png
+    title: "FlowGait: Enabling Robust Long-Term Gait Recognition Across Real-World Covariates with mmWave Radar"
+    title_zh: "FlowGait：利用毫米波雷达实现跨真实协变量的鲁棒长期步态识别"
+    authors: "<strong>D Wang</strong>, C He, L Wang, C Meng, X Fan, Y Zhang"
+    publication: "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems, 2026"
+    publication_zh: "2026 年 CHI 人机交互会议论文集，2026"
+    links:
+      - label: Scholar
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cjSBDlAAAAAJ&sortby=pubdate&citation_for_view=cjSBDlAAAAAJ:2osOgNQ5qMEC"
+  - venue: "IMWUT 2025"
+    image: publication_preview/mmmuse.png
+    title: "mmMUSE: An mmWave-based Motion-resilient Universal Speech Enhancement System"
+    title_zh: "mmMUSE：基于毫米波的抗运动通用语音增强系统"
+    authors: "L Wang, K Wang, <strong>D Wang</strong>, Y Zuo, C He, C Meng, X Fan, H Ren, Y Zhang"
+    publication: "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, 2025"
+    publication_zh: "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies，2025"
+    links:
+      - label: Scholar
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cjSBDlAAAAAJ&sortby=pubdate&citation_for_view=cjSBDlAAAAAJ:qjMakFHDy7sC"
+  - venue: "MobiCom 2025"
+    image: publication_preview/ghost.png
+    title: "Ghost Points Matter: Far-Range Vehicle Detection with a Single mmWave Radar in Tunnel"
+    title_zh: "Ghost Points Matter：利用单个毫米波雷达进行隧道远距离车辆检测"
+    authors: "C He, R Xia, C Meng, X Fan, <strong>D Wang</strong>, H Ren, J Ji, Y Zhang"
+    publication: "Proceedings of the 31st Annual International Conference on Mobile Computing and Networking, 2025"
+    publication_zh: "第 31 届移动计算与网络国际会议论文集，2025"
+    links:
+      - label: Scholar
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cjSBDlAAAAAJ&sortby=pubdate&citation_for_view=cjSBDlAAAAAJ:Tyk-4Ss8FVUC"
+  - venue: "IMWUT 2025"
+    image: publication_preview/gr-fall.png
+    title: "GR-Fall: A Fall Detection System with Gait Recognition for Indoor Environments Using SISO mmWave Radar"
+    title_zh: "GR-Fall：基于 SISO 毫米波雷达和步态识别的室内跌倒检测系统"
+    authors: "C Meng, C He, <strong>D Wang</strong>, Y Xiao, L Wang, X Fan, L Zhang, Y Zhang"
+    publication: "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, 2025"
+    publication_zh: "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies，2025"
+    links:
+      - label: Scholar
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cjSBDlAAAAAJ&sortby=pubdate&citation_for_view=cjSBDlAAAAAJ:9yKSN-GCB0IC"
+  - venue: "IMWUT 2024"
+    image: publication_preview/rdgait.svg
+    title: "RDGait: A mmWave Based Gait User Recognition System for Complex Indoor Environments Using Single-Chip Radar"
+    title_zh: "RDGait：面向复杂室内环境的单芯片毫米波步态用户识别系统"
+    authors: "<strong>D Wang</strong>, X Zhang, K Wang, L Wang, X Fan, Y Zhang"
+    publication: "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, 2024"
+    publication_zh: "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies，2024"
+    links:
+      - label: Scholar
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cjSBDlAAAAAJ&sortby=pubdate&citation_for_view=cjSBDlAAAAAJ:YsMSGLbcyi4C"
+  - venue: "RA-L 2024"
+    image: publication_preview/mmplace.png
+    title: "mmPlace: Robust Place Recognition with Intermediate Frequency Signal of Low-Cost Single-Chip Millimeter Wave Radar"
+    title_zh: "mmPlace：利用低成本单芯片毫米波雷达中频信号实现鲁棒地点识别"
+    authors: "C Meng, Y Duan, C He, <strong>D Wang</strong>, X Fan, Y Zhang"
+    publication: "IEEE Robotics and Automation Letters 9 (6), 4878-4885, 2024"
+    publication_zh: "IEEE Robotics and Automation Letters 9 (6), 4878-4885，2024"
+    links:
+      - label: Scholar
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cjSBDlAAAAAJ&sortby=pubdate&citation_for_view=cjSBDlAAAAAJ:IjCSPb-OGe4C"
+  - venue: "arXiv 2022"
+    image: publication_preview/maroam.png
+    title: "MAROAM: Map-based Radar SLAM through Two-step Feature Selection"
+    title_zh: "MAROAM：通过两阶段特征选择实现基于地图的雷达 SLAM"
+    authors: "<strong>D Wang</strong>, Y Duan, X Fan, C Meng, J Ji, Y Zhang"
+    publication: "arXiv preprint arXiv:2210.13797, 2022"
+    publication_zh: "arXiv 预印本 arXiv:2210.13797，2022"
+    links:
+      - label: Scholar
+        url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cjSBDlAAAAAJ&sortby=pubdate&citation_for_view=cjSBDlAAAAAJ:UeHWp8X0CEIC"
+contact:
+  email: wdq15588@mail.ustc.edu.cn
+  google_scholar: "https://scholar.google.com/citations?user=cjSBDlAAAAAJ&hl=en"
